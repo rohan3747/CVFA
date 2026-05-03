@@ -1,0 +1,15 @@
+Q2: Earrings Size Estimation
+Scale = 0.198 mm/pixel
+
+Earring 1
+Pixel width  = 380 px
+Pixel height = 393 px
+Real width   = 75.24 mm
+Real height  = 77.81 mm
+
+Earring 2
+Pixel width  = 381 px
+Pixel height = 393 px
+Real width   = 75.44 mm
+Real height  = 77.81 mm
+
