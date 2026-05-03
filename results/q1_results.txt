@@ -1,0 +1,32 @@
+Q1(a): Total Least Squares using first line only
+a = -0.773562
+b = 0.633721
+c = 3.794192
+Line equation: -0.773562x + 0.633721y + 3.794192 = 0
+Slope-intercept form: y = 1.220666x + -5.987165
+
+Q1(b): RANSAC detected lines
+
+Line 1
+a = 0.433830
+b = 0.900995
+c = -1.872732
+Line equation: 0.433830x + 0.900995y + -1.872732 = 0
+Slope-intercept form: y = -0.481501x + 2.078517
+Inlier count = 119
+
+Line 2
+a = -0.775158
+b = 0.631767
+c = 3.764684
+Line equation: -0.775158x + 0.631767y + 3.764684 = 0
+Slope-intercept form: y = 1.226968x + -5.958973
+Inlier count = 86
+
+Line 3
+a = -0.722137
+b = 0.691750
+c = -0.694144
+Line equation: -0.722137x + 0.691750y + -0.694144 = 0
+Slope-intercept form: y = 1.043927x + 1.003460
+Inlier count = 82
